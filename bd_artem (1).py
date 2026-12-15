@@ -9,7 +9,7 @@ from telebot import types
 connect = sqlite3.connect('mytelebotdata.db', check_same_thread=False)
 cur = connect.cursor()
 #токен бота
-token='8300170377:AAHC-1CRry3UyZv0KuqjVpT8GXknyM9wbA0'
+token='вставьте суда текст'
 bot=telebot.TeleBot(token)
 
 reg_list = []
